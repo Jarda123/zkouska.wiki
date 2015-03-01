@@ -1,4 +1,4 @@
-Welcome to the zkouska wiki!
+# Welcome to the zkouska wiki!
 
 h1.title
   * {nav ul li a} 
